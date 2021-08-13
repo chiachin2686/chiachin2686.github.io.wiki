@@ -5,3 +5,4 @@
 - 2021/7/30   &ensp;Linux 常用指令
 - 2021/8/2    &ensp;Markdown 筆記
 - 2021/8/9    &ensp;Raspberry Pi 使用 Ubuntu Server
+- 2021/8/13    &ensp;Cloud Study Jam 參加心得

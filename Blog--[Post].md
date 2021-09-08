@@ -6,3 +6,6 @@
 - 2021/8/2    &ensp;Markdown 筆記
 - 2021/8/9    &ensp;Raspberry Pi 使用 Ubuntu Server
 - 2021/8/13   &ensp;Cloud Study Jam 參加心得
+- 2021/9/1   &ensp;使用 Personal Access Token 進行 GitHub 認證
+- 2021/9/2   &ensp;AWS 台灣雲端高峰會參與紀錄
+- 2021/9/7   &ensp;使用 Vim 編輯文件
